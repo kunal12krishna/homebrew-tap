@@ -1,6 +1,6 @@
 # kunal12krishna/tap
 
-Homebrew tap for [Circularity](https://circularity.pages.dev/), a free, open-source file converter for the Mac. Drag a file, tap Shift, and drop it on a format; the new file lands next to the original.
+Homebrew tap for [Circularity](https://circularity.pages.dev/), a free, open-source file converter for the Mac. Drag a file, tap Shift, and drop it on a format; the new file lands next to the original. It does pictures, PDFs, Office files, video to MP3 or GIF, and more.
 
 <p align="center"><img src="https://raw.githubusercontent.com/kunal12krishna/Circularity/main/docs/media/three-wheels.png" width="820" alt="The three wheels: Convert, Tools and Actions"></p>
 
@@ -10,7 +10,7 @@ Homebrew tap for [Circularity](https://circularity.pages.dev/), a free, open-sou
 brew install --cask kunal12krishna/tap/circularity
 ```
 
-Needs macOS 13 or later, on Apple silicon or Intel. It installs the disk image from the [latest release](https://github.com/kunal12krishna/Circularity/releases/latest).
+Needs macOS 13 or later, on Apple silicon or Intel. It installs the disk image from the [latest release](https://github.com/kunal12krishna/Circularity/releases/latest): 5.3 MB to download, 10.1 MB once installed.
 
 Circularity isn't notarised by Apple yet, so macOS asks once:
 
