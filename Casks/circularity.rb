@@ -1,6 +1,6 @@
 cask "circularity" do
-  version "0.5.2"
-  sha256 "26f3c37a624228fbeb2bd586f1e823a872203260ae037567d6abff31bc052602"
+  version "0.6.0"
+  sha256 "72ede9d9c5e086cf55251543c17000d1903658b240eefca340ddeded5ac99655"
 
   url "https://github.com/kunal12krishna/Circularity/releases/download/v#{version}/Circularity.dmg",
       verified: "github.com/kunal12krishna/Circularity/"
