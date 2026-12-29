@@ -10,7 +10,7 @@ Homebrew tap for [Circularity](https://circularity.pages.dev/), a free, open-sou
 brew install --cask kunal12krishna/tap/circularity
 ```
 
-Needs macOS 13 or later, on Apple silicon or Intel. It installs the disk image from the [latest release](https://github.com/kunal12krishna/Circularity/releases/latest): 5.3 MB to download, 10.1 MB once installed.
+Needs macOS 13 or later, on Apple silicon or Intel. It installs the disk image from the [latest release](https://github.com/kunal12krishna/Circularity/releases/latest): 4.6 MB to download, 9.7 MB once installed.
 
 macOS will show a warning, because Circularity isn't notarized by Apple yet. Homebrew installs the same app as the website, so the warning is the same, and it comes back after `brew upgrade`.
 
