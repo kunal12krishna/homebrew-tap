@@ -12,10 +12,13 @@ brew install --cask kunal12krishna/tap/circularity
 
 Needs macOS 13 or later, on Apple silicon or Intel. It installs the disk image from the [latest release](https://github.com/kunal12krishna/Circularity/releases/latest): 5.3 MB to download, 10.1 MB once installed.
 
-Circularity isn't notarised by Apple yet, so macOS asks once:
+macOS will show a warning, because Circularity isn't notarized by Apple yet. Homebrew installs the same app as the website, so the warning is the same, and it comes back after `brew upgrade`.
 
-- **macOS 15 and later:** open it once and click **Done**, then **System Settings → Privacy & Security → Open Anyway**.
-- **macOS 13 and 14:** right-click it in Applications and choose **Open**.
+1. Open Circularity. When macOS warns you, click **Done**, not **Move to Trash**.
+2. Open **System Settings → Privacy & Security** and scroll down.
+3. Click **Open Anyway**. macOS asks you to confirm, then Circularity opens.
+
+**On macOS 13 or 14:** right-click Circularity in Applications, choose **Open**, then **Open** again.
 
 ## Update and uninstall
 

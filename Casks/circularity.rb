@@ -26,10 +26,14 @@ cask "circularity" do
   ]
 
   caveats <<~EOS
-    Circularity isn't notarised by Apple yet, so macOS asks once:
+    macOS will show a warning, because Circularity isn't notarized by Apple yet.
+    Homebrew doesn't change that, and the warning comes back after an upgrade.
 
-      macOS 15 and later: open it once and click Done, then go to
-        System Settings > Privacy & Security > Open Anyway
-      macOS 13 and 14: right-click it in Applications and choose Open
+      1. Open Circularity. When macOS warns you, click Done, not Move to Trash.
+      2. Open System Settings > Privacy & Security and scroll down.
+      3. Click Open Anyway. macOS asks you to confirm, then Circularity opens.
+
+    On macOS 13 or 14: right-click Circularity in Applications, choose Open,
+    then Open again.
   EOS
 end
